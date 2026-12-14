@@ -1,0 +1,41 @@
+name: Bug or Crash Report
+description: Report a bug, missing graphic, or game crash in ML Matchday Suite
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! For crashes, please enable `[diagnostics] enabled = true` in `MLMatchdaySuite.ini`, reproduce once, and attach your `sider.log` plus the Windows Event Viewer crash entry.
+  - type: input
+    id: suite_version
+    attributes:
+      label: ML Matchday Suite Version
+      placeholder: "e.g. v4.1.1"
+    validations:
+      required: true
+  - type: input
+    id: game_env
+    attributes:
+      label: Game, Patch, and Sider Version
+      placeholder: "e.g. FL 2027 (vanilla or .smk patched), Sider 7.4.1, UML/UCL32/fl27copas"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the exact moment it happened (match minute, half-time, pause menu, league/competition, cold start vs Shift+R).
+    validations:
+      required: true
+  - type: textarea
+    id: event_viewer
+    attributes:
+      label: Windows Event Viewer Entry (for crashes)
+      description: "Windows Logs -> Application -> Error for FL_2027.exe / FL_2026.exe. Paste Faulting module name, Exception code, and Fault offset."
+      placeholder: "Faulting module name: ..., Exception code: 0xc0000005, Fault offset: ..."
+  - type: textarea
+    id: logs
+    attributes:
+      label: sider.log & Additional Context
+      description: Drag and drop your `sider.log` (ideally with `[diagnostics] enabled = true`) or screenshots here.

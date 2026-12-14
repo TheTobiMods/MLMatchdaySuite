@@ -1,0 +1,12 @@
+name: Feature Request
+description: Suggest an improvement, broadcaster tweak, or new feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement and which module it applies to.
+    validations:
+      required: true
