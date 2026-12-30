@@ -2,6 +2,27 @@
 
 All notable releases of **ML Matchday Suite**.
 
+## [Road to V5: LaLiga](https://github.com/TheTobiMods/MLMatchdaySuite/releases/tag/road-to-v5-laliga) — 2026-12-30 (preview)
+
+A first look at V5, built around LaLiga EA SPORTS. Other leagues keep their v4.1.1 graphics.
+
+### New
+- **MLBroadcast:** the LaLiga World Feed broadcast package. It includes the scorebug, line-ups, the match start card, match stats, next matches and "still to come".
+- **Player pictures drawn from your own game:** `MLPortraitBaker.dll` draws the players from your installed faces and kits, on your PC. The mod ships no faces, kits or player pictures.
+- **MLStandings:** a new LaLiga table with the real LaLiga logo and font. It re-sorts live in the second half.
+- **MLAnnounce:** the LaLiga goal card shows the scorer walking in 3D.
+- **MLInsights:** LaLiga stat boards and the player of the match in 3D.
+- **MLPreMatch:** the LaLiga pre-match show.
+- **MLMenus:** a compact LaLiga pause menu.
+
+### Changed
+- The suite now installs into `SiderAddons/modules/MLMatchdaySuite/`. The `sider.ini` lines become `lua.module = "MLMatchdaySuite\MLxxx.lua"`.
+
+### Not included yet
+- MLStudio and the goal moment (the camera hold on the scorer after a goal). Both come with V5.
+
+---
+
 ## [v4.1.1](https://github.com/TheTobiMods/MLMatchdaySuite/releases/tag/v4.1.1) — 2026-12-14
 
 ### Fixed
