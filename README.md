@@ -8,8 +8,8 @@ ML Matchday Suite turns Master League matchdays into a full TV broadcast experie
 
 > **[Download the latest release (`v4.1.1`) →](https://github.com/TheTobiMods/MLMatchdaySuite/releases/latest)**
 >
-> **New preview: [Road to V5: LaLiga →](https://github.com/TheTobiMods/MLMatchdaySuite/releases/tag/road-to-v5-laliga)**
-> The LaLiga World Feed look: the new MLBroadcast package, 3D goal cards and player of the match, a new standings table, the pre-match show and the pause menu. It installs into `modules/MLMatchdaySuite/`, so read its release notes before you install.
+> **New preview: [Road to V5: LaLiga (update 1) →](https://github.com/TheTobiMods/MLMatchdaySuite/releases/tag/road-to-v5-laliga-update-1)**
+> The LaLiga World Feed look: the new MLBroadcast package, the goal moment, a half-time show, 3D goal cards and player of the match, a new standings table, the pre-match show with music and the pause menu. It installs into `modules/MLMatchdaySuite/`, so read its release notes before you install.
 
 ---
 

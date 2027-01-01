@@ -2,6 +2,24 @@
 
 All notable releases of **ML Matchday Suite**.
 
+## [Road to V5: LaLiga (update 1)](https://github.com/TheTobiMods/MLMatchdaySuite/releases/tag/road-to-v5-laliga-update-1) — 2027-01-01 (preview)
+
+### New
+- **Goal moment (MLBroadcast):** after a goal, the kick-off is held while the camera goes close on the scorer and the goal card comes in. On by default; `goal_moment = 0` turns it off.
+- **Half-time show (MLBroadcast + MLMenus):** studio boards with the goals, the numbers, the best player so far, the other matches and the table, with the players in 3D. It ends in a LaLiga half-time menu.
+- **LaLiga pre-match music (MLPreMatch):** `[prematch] music` and `music_volume`.
+- **Line-ups use your Sider faces** (`cpk.root` in `sider.ini`).
+- New settings: `scorebug_stays`, `portraits`, `broadcaster = none` or a list, `[general] card_size`, `[standings] live_updates`.
+
+### Fixed
+- **MLBroadcast stays out of other leagues' matches:** its changes to the game's code, the goal moment and the player picture DLL only come in for LaLiga matches.
+- The game's own "distance dribbled" stat no longer shows in LaLiga. Also fixed: the scorers strip, own goals marked (OG)/(PP), the scorebug during replays and added time, the league table at full time, added-time mods such as RealAddedTime, and 16:10 screens.
+
+### Removed
+- The old DAZN look for LaLiga. LaLiga is World Feed only; a `dazn_es` setting gets the World Feed.
+
+---
+
 ## [Road to V5: LaLiga](https://github.com/TheTobiMods/MLMatchdaySuite/releases/tag/road-to-v5-laliga) — 2026-12-30 (preview)
 
 A first look at V5, built around LaLiga EA SPORTS. Other leagues keep their v4.1.1 graphics.
